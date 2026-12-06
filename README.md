@@ -3,7 +3,7 @@ in this game you have to claim one of the four tycoons(plot) availible, which be
 
 The game inludes 4 tycoons, a weapon shop with a gun and a sword, a boost shop with a jump speed and coin boost, a music which your able to play and stop and a tutorial for newbies to help move better in the game.
 
-This game was built  inside roblox studio using the language lua and ai was used barely to fix some simple error codes and some free noncopyright assets like the music was used.
+This game was built  inside roblox studio using the language lua and ai code was barely used mainly to fix some simple error codes and some free noncopyright assets like the music was used.
 
 how to run: Download this repositry 
 open roblox studio 
