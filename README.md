@@ -1,4 +1,5 @@
 Tayaki Tycoon
+
 in this game you have to claim one of the four tycoons(plot) availible, which becomes your designated plot then wait up as you have 10 coins to purchase the first dropper to be able to produce tayakis to earn more coins, moving on in the game your able to earn more coins and upgrade your droppers and able to buy different boosts and weapons to fight your friends :D.
 
 The game inludes 4 tycoons, a weapon shop with a gun and a sword, a boost shop with a jump speed and coin boost, a music which your able to play and stop and a tutorial for newbies to help move better in the game.
