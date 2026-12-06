@@ -6,11 +6,17 @@ The game inludes 4 tycoons, a weapon shop with a gun and a sword, a boost shop w
 
 This game was built  inside roblox studio using the language lua and ai code was barely used mainly to fix some simple error codes and some free noncopyright assets like the music was used.
 
-how to run: Download this repositry 
-open roblox studio 
-import/open the following repositry 
-and explore the scripts and system 
+playlink : https://www.roblox.com/games/76542584548710/Tayaki-Tycoon
 
+how to run: Download Roblox Studio
+open roblox studio 
+import/open the following following .rblx file
+and explore the scripts and system
+press play to run the game.
+
+credits to 
+UI: Cartoon UI Pack by Bylocks (@bylocks52)
+Music: Monume (Pixabay)
 
 by 
 tayaki: snipdip
